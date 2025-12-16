@@ -45,9 +45,7 @@ Understanding this structure is not required to run the app, but it helps when n
 
 ## Configuration and Permissions
 
-The application requires certain permissions to function correctly, including access to network state and background execution. These permissions are declared in the Android manifest and may prompt the user at runtime.
-
-Developers should ensure that:
+The application requires certain permissions to function correctly, including access to network state and background execution. These permissions are declared in the Android manifest and may prompt the user at runtime. Developers should ensure that:
 
 * Required permissions are granted on the test device
 * Battery optimization settings do not prevent background services from running
