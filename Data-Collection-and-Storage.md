@@ -7,10 +7,10 @@ The goal of this documentation is to clearly explain what data exists in the sys
 The application focuses on collecting network performance metrics, not personal content. The types of data collected are limited to what is necessary to evaluate Wi-Fi and cellular behavior. Examples of collected data include:
 
 * Network type (Wi-Fi or cellular)
-* Signal strength indicators
+* Throughput over Time
 * Latency and connectivity statistics
-* Timestamped performance measurements
-* Application state metadata (e.g., monitoring active or inactive)
+* Download vs. Signal Strength
+* Download vs. Link Speed
 
 *Disclaimer:* No user-generated content (such as messages, media, or browsing history) is collected by the application.
 
