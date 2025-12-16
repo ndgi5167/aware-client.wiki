@@ -4,9 +4,7 @@ The goal of this documentation is to help people understand how the mobile codeb
 
 ## High‑Level Architecture
 
-At a high level, the mobile application follows a layered architecture that separates user interface logic, background services, and data handling. This separation helps reduce coupling between components and makes the system easier to test and modify.
-
-The main layers of the app include:
+At a high level, the mobile application follows a layered architecture that separates user interface logic, background services, and data handling. This separation helps reduce coupling between components and makes the system easier to test and modify. The main layers of the app include:
 
 * **User Interface (UI) Layer** – screens and user interactions
 * **Service Layer** – background monitoring and system services
@@ -19,9 +17,7 @@ Each layer has a clearly defined responsibility and interacts with other layers 
 
 ## User Interface Layer
 
-The UI layer is responsible for all user‑facing components of the app. This includes activities, fragments, and UI controllers that allow users to interact with the system.
-
-Primary responsibilities of the UI layer include:
+The UI layer is responsible for all user‑facing components of the app. This includes activities, fragments, and UI controllers that allow users to interact with the system. The responsibilities of the UI layer include:
 
 * User login and logout flows
 * Enabling or disabling data collection
@@ -34,9 +30,7 @@ The UI layer does not directly perform network monitoring or data collection. In
 
 ## Background Services and Monitoring
 
-Because the application must continue collecting data even when not actively in use, background services play a critical role.
-
-Key responsibilities of the service layer include:
+Because the application must continue collecting data even when not actively in use, background services play a critical role. Key responsibilities of the service layer include:
 
 * Monitoring Wi‑Fi and cellular network performance
 * Collecting metrics at scheduled intervals
@@ -55,17 +49,13 @@ The networking layer handles all communication between the mobile app and the ba
 * Receiving configuration updates or control messages
 * Handling authentication tokens for API requests
 
-To improve reliability, network requests are designed to be resilient to temporary connectivity loss. If the device is offline, data can be queued locally and transmitted once a stable connection becomes available.
-
-This layer does not handle authentication logic directly, but it relies on securely stored access tokens obtained during the authentication process.
+To improve reliability, network requests are designed to be resilient to temporary connectivity loss. If the device is offline, data can be queued locally and transmitted once a stable connection becomes available. This layer does not handle authentication logic directly, but it relies on securely stored access tokens obtained during the authentication process.
 
 ---
 
 ## Data Layer and Local Storage
 
-The data layer is responsible for temporarily storing collected metrics and application state on the device.
-
-Responsibilities include:
+The data layer is responsible for temporarily storing collected metrics and application state on the device. Responsibilities include:
 
 * Buffering collected data before upload
 * Storing user preferences and app configuration
@@ -87,9 +77,7 @@ From a structural perspective:
 
 ## Error Handling and Resilience
 
-The mobile app is designed to handle failures gracefully, especially given the challenges of mobile environments.
-
-Examples include:
+The mobile app is designed to handle failures gracefully, especially given the challenges of mobile environments. These are some examples:
 
 * Network failures during data upload
 * App restarts due to system resource constraints
@@ -101,6 +89,4 @@ Each layer includes basic error handling to ensure that failures do not crash th
 
 ## Maintainability and Extensibility
 
-The modular structure of the mobile application makes it easier to extend over time. New monitoring features, UI screens, or backend integrations can be added by extending the appropriate layer without rewriting existing components.
-
-By keeping responsibilities clearly separated, the app remains readable, testable, and adaptable to future project requirements or research goals.
+The modular structure of the mobile application makes it easier to extend over time. New monitoring features, UI screens, or backend integrations can be added by extending the appropriate layer without rewriting existing components. By keeping responsibilities clearly separated, the app remains readable, testable, and adaptable to future project requirements or research goals.
