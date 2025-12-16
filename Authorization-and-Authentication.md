@@ -15,7 +15,7 @@ Authentication must always occur before authorization. This separation allows us
 
 ## User Roles and Access Model
 
-Our application will use Role-Based Access Control (RBAC) to manage authorization. Instead of granting permissions directly to individual users, permissions are grouped by role. Each user is assigned one role, which determines their allowed actions within the app and backend systems.
+Our application will use Role-Based Access Control (RBAC) to manage authorization. Instead of granting permissions directly to individual users, permissions are grouped by role. Each user is assigned one role, which determines what they can do within the app and backend systems.
 
 ### Defined Roles
 
@@ -49,13 +49,13 @@ This role separation enforces the principle of least privilege, ensuring that us
 
 ## User Data Ownership and Consent
 
-In addition to administrator-controlled authorization, end users retain control over data collection on their own devices. Test users can:
+In addition to administrator-controlled authorization, end users still retain control over data collection on their own devices. Test users can:
 
 * Enable or disable data logging
 * Stop data collection at any time
 * Control when background monitoring is active
 
-This design choice supports transparency and user autonomy, which are critical for building trust in a monitoring application that runs in the background for extended periods.
+This design choice supports transparency and user autonomy, which are needed for building trust in a monitoring application that runs in the background for extended periods.
 
 ---
 
@@ -63,7 +63,7 @@ This design choice supports transparency and user autonomy, which are critical f
 
 ### Single-Factor vs Multi-Factor Authentication
 
-Basic single-factor authentication (username and password) is easy to implement but insufficient for users with elevated privileges. To reduce the risk of credential theft and account compromise, our system differentiates authentication strength by role:
+Basic single-factor authentication (username and password) is easy to implement but not very secure for users with higher privilege. To reduce the risk of credential theft and account compromise, our system differentiates authentication strength by role:
 
 * **Regular users**: single-factor authentication is acceptable
 * **Administrators and developers**: multi-factor authentication (MFA) is required
@@ -75,17 +75,13 @@ The primary MFA approach for privileged users is two-factor authentication (2FA)
 * Time-based one-time passwords (TOTP)
 * Authenticator applications instead of SMS-based codes
 
-This approach provides strong security while remaining practical for a small development team and a mobile-first environment.
-
-On supported Android devices, biometric authentication (such as fingerprint unlock) may be used as a convenience layer, but it does not replace the underlying authentication factors.
+This approach provides strong security while remaining practical for a small development team and a mobile-first environment. On supported Android devices, biometric authentication (such as fingerprint unlock) may be used as a convenience layer, but it does not replace the underlying authentication factors.
 
 ---
 
 ## Identity Provider Integration
 
-To avoid storing passwords directly in the application, the system will integrate with a secure identity provider using OAuth 2.0 and/or OpenID Connect.
-
-Key benefits of this approach include:
+To avoid storing passwords directly in the application, the system will integrate with a secure identity provider using OAuth 2.0 and/or OpenID Connect. Key benefits of this approach include:
 
 * Reduced exposure of user credentials
 * Token-based authentication instead of password reuse
@@ -97,7 +93,7 @@ Access tokens will be short-lived to limit the impact of token compromise, while
 
 ## Session and Token Management
 
-To further protect authenticated sessions, the system enforces several safeguards:
+To further protect authenticated sessions, the system takes several precautionary measures:
 
 * Session timeouts to prevent unauthorized access if a device is lost or left unattended
 * Short-lived access tokens to reduce the attack window
