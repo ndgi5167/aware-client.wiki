@@ -60,8 +60,6 @@ On the backend, collected data is stored in a structured format suitable for ana
 * Separating raw and processed datasets
 * Supporting efficient querying and aggregation
 
-Access to backend-stored data is restricted based on user roles, as defined in the authentication and authorization system.
-
 ---
 
 ## Privacy and Data Protection
@@ -79,25 +77,11 @@ These protections ensure that even technical performance data cannot easily be l
 
 ## Data Retention and Cleanup
 
-Data stored locally on the device is treated as temporary. Once data has been successfully transmitted and confirmed by the backend, local copies may be deleted to free storage space. On the backend:
+Data stored locally on the device is treated as temporary. Once data has been successfully transmitted and confirmed by the backend, local copies can be deleted to free storage space. On the backend:
 
 * Retention policies determine how long raw data is kept
 * Older data may be aggregated or anonymized
 * Logs and metrics are periodically reviewed and cleaned
-
-Retention policies may be adjusted based on research needs or sponsor requirements.
-
----
-
-## Failure Handling and Recovery
-
-The system is designed to handle failures gracefully at each stage of data handling:
-
-* Local buffering prevents data loss during offline periods
-* Upload retries handle transient network failures
-* Validation checks ensure corrupted or incomplete data is rejected
-
-Errors related to data collection or transmission are logged for debugging and monitoring purposes.
 
 ---
 
