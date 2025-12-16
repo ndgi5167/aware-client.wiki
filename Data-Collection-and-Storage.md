@@ -18,7 +18,7 @@ The application focuses on collecting network performance metrics, not personal 
 
 ## Data Collection Triggers
 
-Data collection is event-driven and configurable rather than continuous. Collection may occur:
+Data collection is event-driven and configurable instead of continuous. Collection may occur:
 
 * At scheduled intervals while monitoring is enabled
 * When network state changes (Wi-Fi to cellular)
