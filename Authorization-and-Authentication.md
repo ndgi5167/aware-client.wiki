@@ -70,7 +70,7 @@ Basic single-factor authentication (username and password) is easy to implement 
 
 ### Supported MFA Methods
 
-The primary MFA approach for privileged users is **two-factor authentication (2FA)** using software-based tokens:
+The primary MFA approach for privileged users is two-factor authentication (2FA) using software-based tokens:
 
 * Time-based one-time passwords (TOTP)
 * Authenticator applications instead of SMS-based codes
@@ -99,9 +99,9 @@ Access tokens will be short-lived to limit the impact of token compromise, while
 
 To further protect authenticated sessions, the system enforces several safeguards:
 
-* **Session timeouts** to prevent unauthorized access if a device is lost or left unattended
-* **Short-lived access tokens** to reduce the attack window
-* **Secure token storage** on the mobile device
+* Session timeouts to prevent unauthorized access if a device is lost or left unattended
+* Short-lived access tokens to reduce the attack window
+* Secure token storage on the mobile device
 
 These measures balance security with performance, ensuring that authentication checks do not significantly impact battery life or background execution.
 
