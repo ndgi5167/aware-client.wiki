@@ -1,4 +1,4 @@
-The goal of this documentation is to help developers understand how the mobile codebase is organized, how different components interact, and where specific functionality should be implemented or extended in the future. The mobile app is designed with maintainability and long‑running background operation in mind, since it is expected to collect data over extended periods with minimal user interaction.
+The goal of this documentation is to help people understand how the mobile codebase is organized and where specific functionality should be implemented or extended in the future. The mobile app is designed with maintainability and long‑running background operation in mind, since it is expected to collect data over extended periods with minimal user interaction.
 
 ---
 
