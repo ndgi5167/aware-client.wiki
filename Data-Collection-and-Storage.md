@@ -4,9 +4,7 @@ The goal of this documentation is to clearly explain what data exists in the sys
 
 ## Overview of Collected Data
 
-The application focuses on collecting network performance metrics, not personal content. The types of data collected are limited to what is necessary to evaluate Wi-Fi and cellular behavior.
-
-Examples of collected data include:
+The application focuses on collecting network performance metrics, not personal content. The types of data collected are limited to what is necessary to evaluate Wi-Fi and cellular behavior. Examples of collected data include:
 
 * Network type (Wi-Fi or cellular)
 * Signal strength indicators
@@ -56,9 +54,7 @@ Uploads are retried automatically if they fail due to connectivity issues, with 
 
 ## Backend Storage Model
 
-On the backend, collected data is stored in a structured format suitable for analysis and visualization.
-
-Backend storage responsibilities include:
+On the backend, collected data is stored in a structured format suitable for analysis and visualization. Backend storage responsibilities include:
 
 * Organizing data by time and device identifier
 * Separating raw and processed datasets
