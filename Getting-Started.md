@@ -20,7 +20,7 @@ Before setting up the project, ensure the following tools and dependencies are i
 1. Clone the project repository from GitHub:
 
    ```
-   git clone [<repository-url>](https://github.com/awareframework/aware-client)
+   git clone https://github.com/awareframework/aware-client
    ```
 2. Open Android Studio.
 3. Select Open an existing project and navigate to the cloned repository.
