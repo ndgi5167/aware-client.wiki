@@ -1,5 +1,5 @@
 Welcome to the Team #43 Senior Design Team Wiki!
-![2471D26E-AC45-481B-B21B-1DDD2EEB47FD_4_5005_c](https://github.com/user-attachments/assets/0c56e509-2982-443b-8435-436af94493c9)
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/c5d42f6f-6fa0-41cf-8a06-e8a0aa187d55" />
 
 ---
 
