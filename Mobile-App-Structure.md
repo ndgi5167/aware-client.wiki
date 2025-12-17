@@ -90,3 +90,8 @@ Each layer includes basic error handling to ensure that failures do not crash th
 ## Maintainability and Extensibility
 
 The modular structure of the mobile application makes it easier to extend over time. New monitoring features, UI screens, or backend integrations can be added by extending the appropriate layer without rewriting existing components. By keeping responsibilities clearly separated, the app remains readable, testable, and adaptable to future project requirements or research goals.
+
+---
+##Source
+
+Android Developers. Guide to App Architecture. Google, https://developer.android.com/topic/architecture
