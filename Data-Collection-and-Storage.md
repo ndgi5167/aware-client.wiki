@@ -94,3 +94,9 @@ The data collection and storage pipeline interacts with multiple parts of the sy
 * The **backend services** manage storage, processing, and access
 
 Despite these interactions, data handling logic remains isolated from UI components to maintain clean separation of concerns.
+
+---
+
+## Sources
+
+Android Developers. Data and File Storage Overview. Google, https://developer.android.com/training/data-storage
