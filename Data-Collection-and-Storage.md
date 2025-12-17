@@ -99,4 +99,14 @@ Despite these interactions, data handling logic remains isolated from UI compone
 
 ## Sources
 
-Android Developers. Data and File Storage Overview. Google, https://developer.android.com/training/data-storage
+- Google. “About the data layer” *Android Developers*.  
+  https://developer.android.com/topic/architecture/data-layer
+  Accessed 14 Dec. 2025.
+
+- Google. “Background Tasks Overview.” *Android Developers*.  
+  https://developer.android.com/develop/background-work/background-tasks  
+  Accessed 14 Dec. 2025.
+
+- Google. “About the local database” *Android Developers*.  
+  https://developer.android.com/training/data-storage/room
+  Accessed 14 Dec. 2025.
