@@ -65,14 +65,14 @@ This design choice supports transparency and user autonomy, which are needed for
 
 Basic single-factor authentication (username and password) is easy to implement but not very secure for users with higher privilege. To reduce the risk of credential theft and account compromise, our system differentiates authentication strength by role:
 
-* **Regular users**: single-factor authentication is acceptable
-* **Administrators and developers**: multi-factor authentication (MFA) is required
+* Regular users: single-factor authentication is standard
+* Administrators and developers: multi-factor authentication is required
 
 ### Supported MFA Methods
 
 The primary MFA approach for privileged users is two-factor authentication (2FA) using software-based tokens:
 
-* Time-based one-time passwords (TOTP)
+* Time-based one-time passwords
 * Authenticator applications instead of SMS-based codes
 
 This approach provides strong security while remaining practical for a small development team and a mobile-first environment. On supported Android devices, biometric authentication (such as fingerprint unlock) may be used as a convenience layer, but it does not replace the underlying authentication factors.
@@ -135,25 +135,25 @@ All authentication and authorization logic is subject to peer review through Git
 
 ## Sources
 
-- CISA. **“Multi-Factor Authentication.”** *Cybersecurity & Infrastructure Security Agency*.  
+- CISA. “Multi-Factor Authentication.” *Cybersecurity & Infrastructure Security Agency*.  
   https://www.cisa.gov/mfa  
   Accessed 14 Dec. 2025.
 
-- Fortinet. **“Authentication vs Authorization.”** *Fortinet CyberGlossary*.  
+- Fortinet. “Authentication vs Authorization.” *Fortinet CyberGlossary*.  
   https://www.fortinet.com/resources/cyberglossary/authentication-vs-authorization  
   Accessed 14 Dec. 2025.
 
-- IBM. **“Authentication vs. Authorization.”** *IBM Documentation*.  
+- IBM. “Authentication vs. Authorization.” *IBM Documentation*.  
   https://www.ibm.com/topics/authentication-authorization  
   Accessed 14 Dec. 2025.
 
-- ManageEngine. **“Authentication vs Authorization: What’s the Difference?”** *ManageEngine*.  
+- ManageEngine. “Authentication vs Authorization: What’s the Difference?” *ManageEngine*.  
   https://www.manageengine.com/identity-access-management/authentication-vs-authorization.html  
   Accessed 14 Dec. 2025.
 
-- Microsoft Learn. **“Authentication vs. Authorization.”** *Microsoft Learn Identity Platform Documentation*.  
+- Microsoft Learn. “Authentication vs. Authorization.” *Microsoft Learn Identity Platform Documentation*.  
   https://learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization  
   Accessed 14 Dec. 2025.
 
-- Weir, C. S., et al. **“Usability and Security of Two-Factor Authentication.”** *arXiv*, 2013.  
+- Weir, C. S., et al. “Usability and Security of Two-Factor Authentication.” *arXiv*, 2013.  
   https://arxiv.org/abs/1309.5344
