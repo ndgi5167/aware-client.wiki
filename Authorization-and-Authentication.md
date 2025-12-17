@@ -135,9 +135,25 @@ All authentication and authorization logic is subject to peer review through Git
 
 ## Sources
 
-*CISA. “Multi-Factor Authentication.” Cybersecurity & Infrastructure Security Agency, [www.cisa.gov/mfa](http://www.cisa.gov/mfa). Accessed 14 Dec. 2025.
-*Fortinet. “Authentication vs Authorization.” Fortinet CyberGlossary, [www.fortinet.com/resources/cyberglossary/authentication-vs-authorization](http://www.fortinet.com/resources/cyberglossary/authentication-vs-authorization). Accessed 14 Dec. 2025.
-*IBM. “Authentication vs. Authorization.” IBM Documentation, [www.ibm.com/topics/authentication-authorization](http://www.ibm.com/topics/authentication-authorization). Accessed 14 Dec. 2025.
-*ManageEngine. “Authentication vs Authorization: What’s the Difference?” ManageEngine, [www.manageengine.com/identity-access-management/authentication-vs-authorization.html](http://www.manageengine.com/identity-access-management/authentication-vs-authorization.html). Accessed 14 Dec. 2025.
-*Microsoft Learn. “Authentication vs. Authorization.” Microsoft Learn Identity Platform Documentation, [learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization](http://learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization). Accessed 14 Dec. 2025.
-*Weir, C. S., et al. “Usability and Security of Two-Factor Authentication.” arXiv, 2013, [arxiv.org/abs/1309.5344](http://arxiv.org/abs/1309.5344).
+- CISA. **“Multi-Factor Authentication.”** *Cybersecurity & Infrastructure Security Agency*.  
+  https://www.cisa.gov/mfa  
+  Accessed 14 Dec. 2025.
+
+- Fortinet. **“Authentication vs Authorization.”** *Fortinet CyberGlossary*.  
+  https://www.fortinet.com/resources/cyberglossary/authentication-vs-authorization  
+  Accessed 14 Dec. 2025.
+
+- IBM. **“Authentication vs. Authorization.”** *IBM Documentation*.  
+  https://www.ibm.com/topics/authentication-authorization  
+  Accessed 14 Dec. 2025.
+
+- ManageEngine. **“Authentication vs Authorization: What’s the Difference?”** *ManageEngine*.  
+  https://www.manageengine.com/identity-access-management/authentication-vs-authorization.html  
+  Accessed 14 Dec. 2025.
+
+- Microsoft Learn. **“Authentication vs. Authorization.”** *Microsoft Learn Identity Platform Documentation*.  
+  https://learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization  
+  Accessed 14 Dec. 2025.
+
+- Weir, C. S., et al. **“Usability and Security of Two-Factor Authentication.”** *arXiv*, 2013.  
+  https://arxiv.org/abs/1309.5344
