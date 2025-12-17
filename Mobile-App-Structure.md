@@ -92,6 +92,10 @@ Each layer includes basic error handling to ensure that failures do not crash th
 The modular structure of the mobile application makes it easier to extend over time. New monitoring features, UI screens, or backend integrations can be added by extending the appropriate layer without rewriting existing components. By keeping responsibilities clearly separated, the app remains readable, testable, and adaptable to future project requirements or research goals.
 
 ---
-##Source
+## Sources
 
-Android Developers. Guide to App Architecture. Google, https://developer.android.com/topic/architecture
+Google. “Guide to App Architecture  :   App Architecture  :   Android Developers.” Android Developers, developer.android.com/topic/architecture. Accessed 14 Dec. 2025.
+
+Google. “Background Tasks Overview  :   Background Work  :   Android Developers.” Android Developers, developer.android.com/develop/background-work/background-tasks. Accessed 14 Dec. 2025. 
+
+Google. “Ui Layer  :   App Architecture  :   Android Developers.” Android Developers, developer.android.com/topic/architecture/ui-layer. Accessed 14 Dec. 2025. 
