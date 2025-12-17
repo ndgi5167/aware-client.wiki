@@ -130,3 +130,14 @@ Usability is also a concern. While stronger authentication improves security, fr
 ## Code Review
 
 All authentication and authorization logic is subject to peer review through GitHub to reduce the risk of introducing vulnerabilities. Faculty advisors are consulted to validate security decisions and ensure privacy requirements are met.
+
+---
+
+## Sources
+
+*CISA. “Multi-Factor Authentication.” Cybersecurity & Infrastructure Security Agency, [www.cisa.gov/mfa](http://www.cisa.gov/mfa). Accessed 14 Dec. 2025.
+*Fortinet. “Authentication vs Authorization.” Fortinet CyberGlossary, [www.fortinet.com/resources/cyberglossary/authentication-vs-authorization](http://www.fortinet.com/resources/cyberglossary/authentication-vs-authorization). Accessed 14 Dec. 2025.
+*IBM. “Authentication vs. Authorization.” IBM Documentation, [www.ibm.com/topics/authentication-authorization](http://www.ibm.com/topics/authentication-authorization). Accessed 14 Dec. 2025.
+*ManageEngine. “Authentication vs Authorization: What’s the Difference?” ManageEngine, [www.manageengine.com/identity-access-management/authentication-vs-authorization.html](http://www.manageengine.com/identity-access-management/authentication-vs-authorization.html). Accessed 14 Dec. 2025.
+*Microsoft Learn. “Authentication vs. Authorization.” Microsoft Learn Identity Platform Documentation, [learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization](http://learn.microsoft.com/en-us/entra/identity/authentication-vs-authorization). Accessed 14 Dec. 2025.
+*Weir, C. S., et al. “Usability and Security of Two-Factor Authentication.” arXiv, 2013, [arxiv.org/abs/1309.5344](http://arxiv.org/abs/1309.5344).
