@@ -94,8 +94,14 @@ The modular structure of the mobile application makes it easier to extend over t
 ---
 ## Sources
 
-Google. “Guide to App Architecture  :   App Architecture  :   Android Developers.” Android Developers, developer.android.com/topic/architecture. Accessed 14 Dec. 2025.
+- Google. “Guide to App Architecture.” *Android Developers*.  
+  https://developer.android.com/topic/architecture  
+  Accessed 14 Dec. 2025.
 
-Google. “Background Tasks Overview  :   Background Work  :   Android Developers.” Android Developers, developer.android.com/develop/background-work/background-tasks. Accessed 14 Dec. 2025. 
+- Google. “Background Tasks Overview.” *Android Developers*.  
+  https://developer.android.com/develop/background-work/background-tasks  
+  Accessed 14 Dec. 2025.
 
-Google. “Ui Layer  :   App Architecture  :   Android Developers.” Android Developers, developer.android.com/topic/architecture/ui-layer. Accessed 14 Dec. 2025. 
+- Google. “UI Layer.” *Android Developers*.  
+  https://developer.android.com/topic/architecture/ui-layer  
+  Accessed 14 Dec. 2025.
